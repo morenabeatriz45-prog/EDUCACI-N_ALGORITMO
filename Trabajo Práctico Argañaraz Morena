@@ -1,0 +1,21 @@
+Proceso ejercicio_1
+	// tiendadeinformatica
+	Definir producto1, producto2, producto3, peciototal Como Real;
+	escribir "ingresar el primer producto: ";
+	Leer producto1;
+	escribir "ingresar el segundo producto: ";
+	leer producto2;
+	Escribir  "ingresar el tercer producto. ";
+	leer producto3;
+	preciototal= producto1+producto2+producto3;
+	definir iva Como Real;
+	iva = (preciototal*0.21) + preciototal;
+	escribir "el total con el 21% de iva es: ", iva;
+	definir impuesto Como Real;
+	impuesto = (iva*0.08+iva);
+	escribir "el total del iva + el impuesto adicional es: ", impuesto;
+	definir descuesto Como Real;
+	descuento= impuesto-(impuesto+0.05);
+	escribir "el total con desciento es: ", descuento;
+FinProceso
+	
