@@ -1,0 +1,11 @@
+Proceso selectiva_doble
+	//determinar si un numero es PAR o IMPAR
+	definir numero1 Como Entero
+	escribir "ingresar un numero: ";
+	leer numero1;
+	//SELECTIVA DOBLE
+	si numero1 MOD 2 = 0 Entonces
+		Escribir  "Es un numero PAR ", numero1;
+	SiNo 
+		Escribir "es un numero impar ", numero1;
+	FinSi
