@@ -1,0 +1,16 @@
+Proceso ejercicio_Doble
+	// horario, determinar si es AM o PM, formato 24hs
+	definir hora Como Entero
+	Escribir "ingrese la hora en formato 24 Hs.";
+	leer horas;
+	Si hora > 0  y hora < 24 entonces
+		si hora > 0 y hora < 12 Entonces
+			
+		FinSi
+		escribir "la hora ingresada es: ", hora "am";
+	SiNo
+		escribir "la hora ingresada es: ", hora "pm"; 
+		
+		Si hora
+			
+		FinSi
